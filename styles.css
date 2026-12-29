@@ -292,3 +292,22 @@ html:not(.js) .zt-hero { opacity: 1; pointer-events: auto; }
   .bar input, .bar select { min-width: 0; font-size: 1rem; }
   .zt-hero { gap: 1rem; }
 }
+
+/* Modo oscuro: papel y crema pasan a azul noche; el ámbar y el marino de marca no cambian. */
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --paper: #06142b; --cream: #0b2347; --ink: #eef2fb; --soft: #b0bdd6; --line: rgb(255 255 255 / 0.22); }
+}
+@media (prefers-color-scheme: dark) {
+  .nb.solid { background: rgb(6 20 43 / 0.94); color: #fff; }
+  .drawer a, .pk-num, .quote footer a, .go-line-d { color: #fff; }
+  .ms-prog li.on { border-top-color: var(--amber); color: #fff; }
+}
+@media (prefers-color-scheme: dark) {
+  .nb { color: #fff; }
+  .go:not(.go-amber):not(.go-line):not(.go-line-d) { background: #fff; border-color: #fff; color: var(--navy); }
+  .go-navy:hover { background: var(--amber); border-color: var(--amber); }
+  .go-line-d { border-color: rgb(255 255 255 / 0.6); }
+}
+@media (prefers-color-scheme: dark) {
+  .mark path:last-child { fill: #fff; }
+}
